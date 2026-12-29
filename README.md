@@ -3,7 +3,7 @@
 | Name | Ahmed Ibrahim |
 |:--|:--|
 | **Location** | Egypt |
-| **Current work** | Founder & developer of MyEdgeWatch |
+| **Current work** | Founder & developer of MyEdgeWatch and 3almoftah |
 | **Live product** | [myedgewatch.com](https://myedgewatch.com) |
 | **Project started** | December 2026 |
 
@@ -19,7 +19,11 @@ More pictures and the design of the system: [MyEdgeWatch-Showcase](https://githu
 
 **3almoftah** is a free, non-profit web app for people in Egypt who are finishing or furnishing a flat. It asks what the flat still needs, draws the flat to scale, and suggests goods by size, colour, use and price. It works in Egyptian Arabic and English.
 
-Built with Next.js, TypeScript, Tailwind CSS, Docker and GitHub Actions. It is not online yet, and its source code is private for now.
+Built with Next.js, TypeScript, Tailwind CSS, Docker and GitHub Actions. It is not online yet, and its source code is private.
+
+[![Kinds of corner sofa, drawn with their sizes](images/3almoftah-corner.webp)](https://github.com/dolalightwarrior-rgb/3almoftah-Showcase)
+
+More pictures, features and design: [3almoftah-Showcase](https://github.com/dolalightwarrior-rgb/3almoftah-Showcase)
 
 ## My Role
 
