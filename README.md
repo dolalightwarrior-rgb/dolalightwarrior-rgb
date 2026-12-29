@@ -15,6 +15,12 @@
 
 More pictures and the design of the system: [MyEdgeWatch-Showcase](https://github.com/dolalightwarrior-rgb/MyEdgeWatch-Showcase)
 
+## Second Project: 3almoftah (in development)
+
+**3almoftah** is a free, non-profit web app for people in Egypt who are finishing or furnishing a flat. It asks what the flat still needs, draws the flat to scale, and suggests goods by size, colour, use and price. It works in Egyptian Arabic and English.
+
+Built with Next.js, TypeScript, Tailwind CSS, Docker and GitHub Actions. It is not online yet, and its source code is private for now.
+
 ## My Role
 
 - I decide what the platform does and set the rules behind its numbers (returns, drawdown, risk).
