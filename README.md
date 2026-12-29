@@ -4,22 +4,22 @@
 |:--|:--|
 | **Location** | Egypt |
 | **Current work** | Founder & developer of MyEdgeWatch and 3almoftah |
-| **Live product** | [myedgewatch.com](https://myedgewatch.com) |
-| **Project started** | December 2026 |
+| **Live products** | [myedgewatch.com](https://myedgewatch.com), [3almoftah.com](https://3almoftah.com) |
+| **MyEdgeWatch started** | December 2026 |
 
 ## The Project
 
-**MyEdgeWatch** is a live web platform that monitors MetaTrader 5 trading accounts. It brings all accounts together in one place, calculates time-weighted returns, compares live trading with backtests, and sends alerts by Telegram and e-mail.
+**MyEdgeWatch** is a live web platform that monitors MetaTrader 5 trading accounts. It brings all accounts together in one place, keeps deposits out of the profit, compares live trading with backtests, shows the risk of all open trades, and sends alerts by Telegram and e-mail. It works in 41 languages.
 
 [![MyEdgeWatch home page with demo data](images/myedgewatch-home.webp)](https://myedgewatch.com)
 
-More pictures and the design of the system: [MyEdgeWatch-Showcase](https://github.com/dolalightwarrior-rgb/MyEdgeWatch-Showcase)
+More pictures and the design of the system: [MyEdgeWatch-Showcase](https://github.com/dolalightwarrior-rgb/MyEdgeWatch-Showcase). Videos: [MyEdgeWatch on YouTube](https://www.youtube.com/@MyEdgeWatch)
 
 ## Second Project: 3almoftah
 
 **3almoftah** is a free, non-profit web app for people in Egypt who are finishing or furnishing a flat. It asks what the flat still needs, draws the flat to scale, and suggests goods by size, colour, use and price. It works in Egyptian Arabic and English. Online at [3almoftah.com](https://3almoftah.com).
 
-Built with Next.js, TypeScript, Tailwind CSS, Docker and GitHub Actions. It is not online yet, and its source code is private.
+Built with Next.js, TypeScript, Tailwind CSS, Docker and GitHub Actions. Its source code is private.
 
 [![Kinds of corner sofa, drawn with their sizes](images/3almoftah-corner.webp)](https://github.com/dolalightwarrior-rgb/3almoftah-Showcase)
 
@@ -32,7 +32,7 @@ More pictures, features and design: [3almoftah-Showcase](https://github.com/dola
 - I run the product: server, releases, users and support.
 - The code is written with an AI coding tool (Claude Code) under my direction, and the commit history shows it.
 
-## Technologies In The Project
+## Technologies In MyEdgeWatch
 
 | Part | Built with |
 |:--|:--|
@@ -40,6 +40,6 @@ More pictures, features and design: [3almoftah-Showcase](https://github.com/dola
 | **MetaTrader 5 collector** | MQL5, read-only: it cannot open or close a trade |
 | **Web app** | HTML, CSS, JavaScript, for phone and computer |
 | **Operations** | Docker, Linux, HTTPS, nightly backups, GitHub Actions |
-| **Quality** | 340+ automated tests, run on every change |
+| **Quality** | 480+ automated tests and a browser check of every page, before each release |
 
-<sub>The screenshot uses demo data. The source code is private because it runs a commercial service.</sub>
+<sub>The MyEdgeWatch screenshot uses demo data. Its source code is private because it runs a commercial service.</sub>
