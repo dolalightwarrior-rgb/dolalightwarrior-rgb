@@ -21,7 +21,7 @@ More pictures and the design of the system: [MyEdgeWatch-Showcase](https://githu
 
 Built with Next.js, TypeScript, Tailwind CSS, Docker and GitHub Actions. Its source code is private.
 
-[![Kinds of corner sofa, drawn with their sizes](images/3almoftah-corner.webp)](https://github.com/dolalightwarrior-rgb/3almoftah-Showcase)
+[![3almoftah home page in English](images/3almoftah-home.webp)](https://github.com/dolalightwarrior-rgb/3almoftah-Showcase)
 
 More pictures, features and design: [3almoftah-Showcase](https://github.com/dolalightwarrior-rgb/3almoftah-Showcase)
 
